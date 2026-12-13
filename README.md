@@ -18,6 +18,8 @@ La versión actualizada de esta metodología se mantiene únicamente en dos siti
 - Medium: https://medium.com/@dariobernabeu/metodologia-hefesto-construccion-de-modelos-dimensionales-0b9c09223db3
 - GitHub:
 
+![Logotipo de HEFESTO](HEFESTO_portada.jpg)
+
 # Índice
 
 - [Comparación con otras metodologías](#comparación-con-otras-metodologías)
@@ -820,7 +822,7 @@ Con el Modelo Lógico finaliza el diseño del Modelo Dimensional en HEFESTO. El 
 
 Este documento está protegido con licencia Creative Commons BY-NC-ND 4.0 International:
 
-![Licencia Creative Commons BY-NC-ND 4.0](license_creative_commons.jpg)
+![Licencia Creative Commons BY-NC-ND 4.0](HEFESTO_license_creative_commons.jpg)
 
 En donde:
 
