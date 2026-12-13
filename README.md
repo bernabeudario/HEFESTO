@@ -16,7 +16,7 @@ Esta metodología se publica de forma abierta y gratuita, con el propósito de c
 
 La versión actualizada de esta metodología se mantiene únicamente en dos sitios:
 - Medium: https://medium.com/@dariobernabeu/metodologia-hefesto-construccion-de-modelos-dimensionales-0b9c09223db3
-- GitHub:
+- GitHub: https://github.com/bernabeudario/HEFESTO
 
 ![Logotipo de HEFESTO](HEFESTO_portada.jpg)
 
