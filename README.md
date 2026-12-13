@@ -247,7 +247,7 @@ En todos los casos, hay que comprobar que se pueda acceder a los datos y que con
 
 En la Fuente de Datos de Chinook, el proceso de venta está representado por el siguiente **Diagrama de Entidad-Relación**, que muestra la información mediante Entidades, Relaciones, Cardinalidades, Claves y Atributos:
 
-![Chinook DB](chinook_db.jpg)
+![Chinook DB](HEFESTO_chinook_db.jpg)
 
 A continuación se expone el **Mapeo** entre ambos modelos:
 
