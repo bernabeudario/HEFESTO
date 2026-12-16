@@ -811,7 +811,7 @@ Con el Modelo Lógico finaliza el diseño del Modelo Dimensional en HEFESTO. El 
 
 | Fecha | Versión | Autores | Detalle del cambio |
 | --- | --- | --- | --- |
-| Miércoles 16 de Dicimbre de 2026 | 4.0 | Ing. Bernabeu R. Dario | Reestructuración de secciones, comparación con otras metodologías, renombrado de los pasos, nuevo caso práctico y Esquema Constelación como integración de modelos, con reutilización de Dimensiones. |
+| Miércoles 16 de Diciembre de 2026 | 4.0 | Ing. Bernabeu R. Dario | Reestructuración de secciones, comparación con otras metodologías, renombrado de los pasos, nuevo caso práctico y Esquema Constelación como integración de modelos, con reutilización de Dimensiones. |
 | Jueves 28 de Septiembre de 2017 | 3.0 | Ing. Bernabeu R. Dario, Ing. García Mattío Mariano | Reestructuración y actualización. |
 | Lunes 19 de Julio de 2010 | 2.0 | Ing. Bernabeu R. Dario | Actualización. |
 | Martes 21 de Abril de 2009 | 1.1 | Ing. Bernabeu R. Dario | Actualización. |
